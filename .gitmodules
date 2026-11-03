@@ -1,0 +1,36 @@
+[submodule "NetHack-5.0.0"]
+	path = NetHack-5.0.0
+	url = https://github.com/HackTechDev/Nethack500_Lubuntu2604.git
+	branch = cybernethack
+[submodule "Nethack_Launcher"]
+	path = Nethack_Launcher
+	url = https://github.com/HackTechDev/Nethack_Launcher.git
+	branch = master
+[submodule "NetHack_MapEditor"]
+	path = NetHack_MapEditor
+	url = https://github.com/HackTechDev/NetHack_MapEditor.git
+	branch = main
+[submodule "NetHack_MonsterEditor"]
+	path = NetHack_MonsterEditor
+	url = https://github.com/HackTechDev/NetHack_MonsterEditor.git
+	branch = main
+[submodule "NetHack_HeroEditor"]
+	path = NetHack_HeroEditor
+	url = https://github.com/HackTechDev/NetHack_HeroEditor.git
+	branch = main
+[submodule "Doom2Nethack"]
+	path = Doom2Nethack
+	url = https://github.com/HackTechDev/Doom2Nethack.git
+	branch = main
+[submodule "YadexEditor"]
+	path = YadexEditor
+	url = https://github.com/HackTechDev/YadexEditor.git
+	branch = master
+[submodule "DGameLaunch"]
+	path = DGameLaunch
+	url = https://github.com/HackTechDev/Nethack_DGameLaunch.git
+	branch = main
+[submodule "TShirt"]
+	path = TShirt
+	url = https://github.com/HackTechDev/Nethack_TShirt.git
+	branch = main
