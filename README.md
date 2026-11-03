@@ -24,7 +24,7 @@ Ce dossier est un dépôt git dont chaque sous-dossier est un **sous-module**
 (un dépôt GitHub séparé). Pour tout récupérer d'un coup :
 
 ```sh
-git clone --recursive <url-du-depot-parent>
+git clone --recursive https://github.com/HackTechDev/CyberNethack.git
 git submodule update --remote      # amener chaque sous-module à sa branche
 ```
 
