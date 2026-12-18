@@ -34,3 +34,7 @@
 	path = TShirt
 	url = https://github.com/HackTechDev/Nethack_TShirt.git
 	branch = main
+[submodule "website"]
+	path = website
+	url = https://github.com/HackTechDev/Nethack_website.git
+	branch = main

@@ -17,6 +17,7 @@ des niveaux de Doom en niveaux NetHack, un serveur de jeu en ligne
 | [`YadexEditor/`](YadexEditor/)                   | Yadex, éditeur de niveaux Doom (WAD) sous X11              |
 | [`DGameLaunch/`](DGameLaunch/)                   | Installation d'un serveur NetHack public (dgamelaunch, SSH) |
 | [`TShirt/`](TShirt/)                             | Design de t-shirt et logo NetHack en SVG                   |
+| [`website/`](website/)                           | Site web CyberNethack : les applications et leurs captures |
 
 Chaque dossier a son propre `README.md`, plus détaillé.
 
