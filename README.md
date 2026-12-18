@@ -9,6 +9,7 @@ des niveaux de Doom en niveaux NetHack, un serveur de jeu en ligne
 | Dossier                                          | Contenu                                                    |
 |--------------------------------------------------|------------------------------------------------------------|
 | [`NetHack-5.0.0/`](NetHack-5.0.0/)               | Le jeu : sources, traduction française, thème cyberpunk    |
+| [`Nethack_Android/`](Nethack_Android/)           | Le jeu sur Android : écran tactile et manette              |
 | [`Nethack_Launcher/`](Nethack_Launcher/)         | Lanceur : menu pour démarrer le jeu et les éditeurs        |
 | [`NetHack_MapEditor/`](NetHack_MapEditor/)       | `nhmapedit` : éditeur de cartes des niveaux spéciaux       |
 | [`NetHack_MonsterEditor/`](NetHack_MonsterEditor/) | `nhmonedit` : éditeur de monstres (robots et mechas)     |
