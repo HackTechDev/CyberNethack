@@ -34,6 +34,10 @@
 	path = TShirt
 	url = https://github.com/HackTechDev/Nethack_TShirt.git
 	branch = main
+[submodule "Nethack_Android"]
+	path = Nethack_Android
+	url = https://github.com/HackTechDev/CyberNethackAndroid.git
+	branch = cyberpunk-fr
 [submodule "website"]
 	path = website
 	url = https://github.com/HackTechDev/Nethack_website.git
