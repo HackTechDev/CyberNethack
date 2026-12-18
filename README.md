@@ -57,6 +57,44 @@ cd NetHack-5.0.0
 Détails : [NetHack-5.0.0/README.md](NetHack-5.0.0/README.md) et
 [INSTALL.md](NetHack-5.0.0/INSTALL.md).
 
+## Le jeu sur Android : CyberNethackAndroid
+
+Portage Android de NetHack 5.0.0, pensé pour l'**écran tactile** et la
+**manette** : aucun clavier n'est nécessaire pour jouer. C'est un fork
+d'[Amphitere](https://github.com/fancypantalons/Amphitere), de
+fancypantalons, branche `cyberpunk-fr` du dépôt
+[HackTechDev/CyberNethackAndroid](https://github.com/HackTechDev/CyberNethackAndroid).
+Il demande **Android 13** ou plus récent et un appareil `arm64-v8a`.
+
+- **Traduction française et thème cyberpunk**, repris de la version PC :
+  le jeu et l'interface (boutons, barre d'état, réglages, manette). La
+  langue se choisit dans **Réglages > Langue** : français Cyberpunk,
+  français classique ou anglais.
+- Habillage néon cyan et magenta, icône et écran de démarrage « @ » ; le
+  thème clair reste disponible.
+- **Éditeur de carte** intégré : on dessine un niveau du doigt, puis
+  **Essayer** le lance dans le jeu avec un personnage d'essai.
+- Export et import des parties dans un fichier zip
+  (**Réglages > Sauvegardes**).
+- Corrections : les 30 états du personnage de NetHack 5.0, l'affichage de
+  l'or, l'alignement des pages mémoire de 16 Ko…
+
+| Le jeu | L'inventaire | Le choix du personnage |
+|:---:|:---:|:---:|
+| <img src="Nethack_Android/doc/captures/jeu.png" width="200" alt="La carte du jeu, la barre d'état et les boutons de commande en français"> | <img src="Nethack_Android/doc/captures/inventaire.png" width="200" alt="L'inventaire, avec des puces, des logiciels, des stims et des implants"> | <img src="Nethack_Android/doc/captures/personnage.png" width="200" alt="Le choix du personnage : Netrunneuse humaine neutre"> |
+
+Compilation (JDK 17, SDK Android 34, NDK `21.4.7075529`, `gcc`, `make`,
+`curl`, gettext) et installation sur un appareil branché en USB :
+
+```sh
+cd Nethack_Android
+./compileCyberNethackAndroid.sh            # --install-sdk : installe le SDK manquant
+adb install -r sys/android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+Détails : [Nethack_Android/README.md](Nethack_Android/README.md) ; ce qui
+reste à faire : [IMPROVEMENTS.md](Nethack_Android/IMPROVEMENTS.md).
+
 ## Les applications
 
 Les quatre outils sont écrits en Python 3 avec `curses`, sans dépendance
