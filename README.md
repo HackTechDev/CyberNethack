@@ -1,10 +1,11 @@
 # NetHack — le jeu et ses outils
 
 Ce dossier réunit une version de **NetHack 5.0.0** traduite en français
-(avec une variante cyberpunk « Night City »), quatre applications en mode
-terminal écrites en Python pour l'accompagner, des outils pour convertir
-des niveaux de Doom en niveaux NetHack, un serveur de jeu en ligne
-(dgamelaunch) et un design de t-shirt.
+(avec une variante cyberpunk « Night City »), son portage sur Android,
+quatre applications en mode terminal écrites en Python pour
+l'accompagner, des outils pour convertir des niveaux de Doom en niveaux
+NetHack, un serveur de jeu en ligne (dgamelaunch), un design de t-shirt
+et un site web qui présente l'ensemble.
 
 | Dossier                                          | Contenu                                                    |
 |--------------------------------------------------|------------------------------------------------------------|
